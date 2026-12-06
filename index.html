@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blind Cartography</title>
+<meta name="description" content="Blind Cartography is the system that orders Echo Bloom's work. Every song, recording, film, notebook page and object is classed, numbered and entered here, with its relations to the rest.">
+<link rel="canonical" href="https://blindcartography.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blind Cartography">
+<meta property="og:title" content="Blind Cartography">
+<meta property="og:description" content="The register of everything Echo Bloom makes: classed, numbered and related.">
+<meta property="og:url" content="https://blindcartography.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1.5' y='5.5' width='29' height='21' fill='%23fbf8f0' stroke='%231f1b17' stroke-width='3'/%3E%3Cpath d='M6 12h20' stroke='%231f1b17'/%3E%3Cpath d='M6 17h14M6 21h10' stroke='%238e2a22'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<div class="page">
+
+<header class="site-header">
+<div class="rule-double" aria-hidden="true"></div>
+<div class="site-header__row">
+<a class="wordmark" href="/">Blind Cartography</a>
+<nav class="site-nav" aria-label="Site">
+<a href="#find">Find a number</a>
+<a href="#classification">The classification</a>
+<a href="#latest">Lately entered</a>
+<a href="#issued">Issued</a>
+<a href="#registrar">The registrar</a>
+</nav>
+</div>
+<div class="rule-single" aria-hidden="true"></div>
+</header>
+
+<main class="main">
+
+<section id="arrival" class="arrival" aria-live="polite" hidden></section>
+
+<section class="hero">
+<div class="hero__text">
+<h1 class="visually-hidden">Blind Cartography</h1>
+<p class="hero__lead">Blind Cartography is the system that orders Echo Bloom's work. Every song, recording, film, notebook page and object is classed, numbered and entered here, with its relations to the rest. It is also the label that issues the records.</p>
+<form id="find" class="lookup" role="search">
+<label>Look up a number
+<input id="find-input" type="text" name="n" placeholder="B.2026.0001" autocomplete="off" autocapitalize="characters" spellcheck="false">
+</label>
+<button class="button" type="submit">Find the entry</button>
+</form>
+<p id="find-message" class="lookup__message" role="status"></p>
+<p id="counts" class="counts">Reading the register…</p>
+</div>
+
+<figure class="figure hero__figure">
+<a class="label label--large" href="/B.2026.0001-CO" data-entry="B.2026.0001-CO" aria-label="Entry B.2026.0001-CO, Piranesi">
+<span class="label__head"><span>Blind Cartography</span><span>Register</span></span>
+<span class="label__number">B.2026.0001-CO</span>
+<span class="label__title">Piranesi</span>
+<span class="label__fields">
+<span class="field"><span>Class</span><span class="field__leader" aria-hidden="true"></span><span>Work</span></span>
+<span class="field"><span>Medium</span><span class="field__leader" aria-hidden="true"></span><span>Composition</span></span>
+<span class="field"><span>Period</span><span class="field__leader" aria-hidden="true"></span><span>Anabasis</span></span>
+</span>
+</a>
+<div class="fork-stem" aria-hidden="true"></div>
+<div class="fork-bar" aria-hidden="true"></div>
+<div class="fork-pair">
+<a class="label" href="/B.2026.0049-SR" data-entry="B.2026.0049-SR"><span class="label__number">B.2026.0049-SR</span><span class="label__title">Album recording</span><span class="label__note">In Anabasis · BC001</span></a>
+<a class="label" href="/B.2026.0062-SR" data-entry="B.2026.0062-SR"><span class="label__number">B.2026.0062-SR</span><span class="label__title">Live recording</span><span class="label__note">In Parousia · BC003</span></a>
+</div>
+<figcaption class="caption">Fig. 1. A song and its two recordings.</figcaption>
+</figure>
+</section>
+
+<section class="anatomy" aria-labelledby="read-h">
+<div class="anatomy__figure">
+<h2 id="read-h" class="anatomy__title">How a number is read</h2>
+<div class="anatomy__number" aria-label="B.2026.0048-CL: B for Bloom, 2026 the year entered, 0048 the order entered, CL the medium">
+<div class="anatomy__part" aria-hidden="true"><span>B</span><span class="anatomy__bracket"></span><span class="anatomy__name">Bloom</span></div>
+<div aria-hidden="true">.</div>
+<div class="anatomy__part" aria-hidden="true"><span>2026</span><span class="anatomy__bracket"></span><span class="anatomy__name">year entered</span></div>
+<div aria-hidden="true">.</div>
+<div class="anatomy__part" aria-hidden="true"><span>0048</span><span class="anatomy__bracket"></span><span class="anatomy__name">order entered</span></div>
+<div aria-hidden="true">-</div>
+<div class="anatomy__part" aria-hidden="true"><span>CL</span><span class="anatomy__bracket"></span><span class="anatomy__name">medium</span></div>
+</div>
+</div>
+<div class="anatomy__text">
+<p>Numbers follow the order things are entered, not the order they were made. A number is never reused or changed.</p>
+<p class="muted">B.2026.0048-CL is the album Anabasis. What is issued for sale carries a second number as well: Anabasis is BC001.</p>
+</div>
+</section>
+
+<section id="classification" class="section">
+<div class="section__head">
+<h2 class="section__title">The classification</h2>
+<p class="section__intro">Every entry is sorted twice: by class, what it is for, and by medium, what it is made of. Each count opens its entries.</p>
+</div>
+<div class="table-frame">
+<table class="classification">
+<thead>
+<tr><th scope="col">Medium</th><th scope="col">Code</th><th scope="col" class="num">Works</th><th scope="col" class="num">Studies</th><th scope="col" class="num">Ephemera</th><th scope="col" class="num">Total</th></tr>
+</thead>
+<tbody id="classification-body"></tbody>
+<tfoot id="classification-foot"></tfoot>
+</table>
+</div>
+<section id="listing" class="listing" aria-live="polite" hidden></section>
+<dl class="key">
+<div><dt>Work</dt><dd>Made to be presented as itself: songs, records, films, covers.</dd></div>
+<div><dt>Study</dt><dd>Made along the way: journal pages, demos, sessions, sketches.</dd></div>
+<div><dt>Ephemera</dt><dd>Made to announce or explain something else: posters, posts, mailers.</dd></div>
+</dl>
+</section>
+
+<section id="latest" class="section">
+<div class="section__head">
+<h2 class="section__title">Lately entered</h2>
+</div>
+<div id="latest-tray" class="tray"><p class="status">Reading the register…</p></div>
+<p class="caption">The newest entries, public or private. When none of the newest is public, the most recent public entry takes the last place.</p>
+</section>
+
+<section id="issued" class="section">
+<div class="section__head">
+<h2 class="section__title">Issued</h2>
+<p class="section__intro">The records Blind Cartography has issued, each the type of its kind, with a BC number beside its Bloom number.</p>
+</div>
+<div id="issued-list" class="issued"><p class="status">Reading the register…</p></div>
+</section>
+
+</main>
+
+<footer id="registrar" class="site-footer">
+<div class="rule-double" aria-hidden="true"></div>
+<div class="site-footer__cols">
+<div class="site-footer__col" style="flex: 1 1 380px;">
+<h2>The registrar</h2>
+<a class="registrar" href="mailto:registrar@blindcartography.com">registrar@blindcartography.com</a>
+<p>For corrections, questions about an entry, or permission to use something in the collection.</p>
+</div>
+<div class="site-footer__col" style="flex: 0 1 280px;">
+<h2>The work is heard at</h2>
+<a href="https://www.echobloom.com">echobloom.com</a>
+<a href="https://www.echobloom.com/list">The Echo Bloom list</a>
+</div>
+</div>
+<p class="caption">The register was opened in November 2026. Numbers are never reused or changed.</p>
+</footer>
+
+</div>
+<noscript><p class="page caption">The register's entries are read when the page opens, which needs JavaScript.</p></noscript>
+</body>
+</html>
